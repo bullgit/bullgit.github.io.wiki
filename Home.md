@@ -1,1 +1,1 @@
-Welcome to the bullgit.github.io wiki!
+Welcome to the bullgit wiki, [[gitch]]!
