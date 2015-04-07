@@ -1,2 +1,0 @@
-to **bomb** someone = sending somebody a lot of messages at once. It's not considered spamming!
-
